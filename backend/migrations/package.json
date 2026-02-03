@@ -1,0 +1,12 @@
+{
+  "name": "restaurant-menu-migration",
+  "version": "1.0.0",
+  "description": "Migration script for restaurant menu system",
+  "main": "migrate.js",
+  "scripts": {
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.3.0"
+  }
+} 
